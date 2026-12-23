@@ -4,13 +4,13 @@
 
 Enables Apple Music's AutoMix on Intel Macs. Also works on Hackintoshes.
 
-Apple turned AutoMix off in the Intel version of Music: the script builds a small patch that turns it back on when the app opens, without touching the system.
+Apple turned off AutoMix in the Intel version of Music. This script builds a small patch that turns it back on when the app opens, without touching the system.
 
 ## Requirements
 
 - Intel Mac, macOS 26 or later
 - Xcode Command Line Tools (`xcode-select --install`)
-- AMFI relaxed (`amfi_get_out_of_my_way=1`). **This lowers macOS security.**
+- AMFI disabled (`amfi_get_out_of_my_way=1`). **This lowers macOS security.**
 
 ## Usage
 
@@ -20,4 +20,4 @@ bash automix-intel-en.sh --no-launch  # installs only
 bash automix-intel-en.sh uninstall    # removes everything
 ```
 
-From then on, always open Music with "Music (AutoMix)".
+From now on, always open Music with "Music (AutoMix)".

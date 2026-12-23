@@ -4,13 +4,13 @@
 
 在 Intel Mac 上启用 Apple Music 的 AutoMix。也适用于黑苹果。
 
-Apple 在 Intel 版“音乐”中关闭了 AutoMix：脚本会编译一个小补丁，在打开应用时重新启用它，不会改动系统。
+Apple 在 Intel 版“音乐”中关闭了 AutoMix：脚本会编译一个小补丁，在打开“音乐”时重新启用 AutoMix，不会修改系统文件。
 
-## 要求
+## 系统要求
 
 - Intel Mac，macOS 26 或更高版本
 - Xcode Command Line Tools (`xcode-select --install`)
-- 放宽 AMFI（`amfi_get_out_of_my_way=1`）。**这会降低 macOS 的安全性。**
+- 关闭 AMFI（`amfi_get_out_of_my_way=1`）。**这会降低 macOS 的安全性。**
 
 ## 使用方法
 
