@@ -4,6 +4,8 @@
 
 Enables Apple Music's AutoMix on Intel Macs. Also works on Hackintoshes.
 
+Apple turned AutoMix off in the Intel version of Music: the script builds a small patch that turns it back on when the app opens, without touching the system.
+
 ## Requirements
 
 - Intel Mac, macOS 26 or later

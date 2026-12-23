@@ -4,6 +4,8 @@
 
 在 Intel Mac 上启用 Apple Music 的 AutoMix。也适用于黑苹果。
 
+Apple 在 Intel 版“音乐”中关闭了 AutoMix：脚本会编译一个小补丁，在打开应用时重新启用它，不会改动系统。
+
 ## 要求
 
 - Intel Mac，macOS 26 或更高版本

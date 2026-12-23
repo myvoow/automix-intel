@@ -4,6 +4,8 @@
 
 Active AutoMix d'Apple Music sur les Mac Intel. Marche aussi sur les Hackintosh.
 
+Apple a désactivé AutoMix dans la version Intel de Musique : le script compile un petit correctif qui le réactive à l'ouverture de l'app, sans toucher au système.
+
 ## Il faut
 
 - Mac Intel, macOS 26 ou plus
