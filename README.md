@@ -1,0 +1,19 @@
+# automix-intel
+
+Active AutoMix d'Apple Music sur les Mac Intel.
+
+## Il faut
+
+- Mac Intel, macOS 26 ou plus
+- Xcode Command Line Tools (`xcode-select --install`)
+- AMFI relâché (`amfi_get_out_of_my_way=1`). **Ça baisse la sécurité de macOS.**
+
+## Utilisation
+
+```bash
+bash automix-intel-fr.sh              # installe et lance Musique
+bash automix-intel-fr.sh --no-launch  # installe seulement
+bash automix-intel-fr.sh uninstall    # enlève tout
+```
+
+Ensuite, ouvre toujours Musique avec « Music (AutoMix) ».
