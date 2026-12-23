@@ -39,4 +39,4 @@ bash spatial-stereo-intel.sh uninstall  # 停用
 
 ## 致谢
 
-感谢 [DBF228](https://github.com/DBF228) 带来的立体声空间化，也感谢发现这个隐藏设置的 [Richy-Z](https://gist.github.com/Richy-Z/b4b093010c26f198d034329528e0088a)。
+感谢 [DBF228](https://github.com/DBF228) 找到启用立体声空间化的方法并分享给我，也感谢 [Richy-Z](https://gist.github.com/Richy-Z/b4b093010c26f198d034329528e0088a) 记录了这个隐藏设置。

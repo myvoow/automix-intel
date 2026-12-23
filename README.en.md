@@ -39,4 +39,4 @@ Tested on a Hackintosh with macOS 26.7.1 and AirPods Pro (1st generation). A mac
 
 ## Thanks
 
-Thanks to [DBF228](https://github.com/DBF228) for Spatialize Stereo, and to [Richy-Z](https://gist.github.com/Richy-Z/b4b093010c26f198d034329528e0088a), who found the hidden setting.
+Thanks to [DBF228](https://github.com/DBF228), who found out how to turn on Spatialize Stereo and shared the method with me, and to [Richy-Z](https://gist.github.com/Richy-Z/b4b093010c26f198d034329528e0088a), who documented the hidden setting.

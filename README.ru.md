@@ -39,4 +39,4 @@ bash spatial-stereo-intel.sh uninstall  # выключает
 
 ## Благодарности
 
-Спасибо [DBF228](https://github.com/DBF228) за пространственное стерео и [Richy-Z](https://gist.github.com/Richy-Z/b4b093010c26f198d034329528e0088a) за найденную скрытую настройку.
+Спасибо [DBF228](https://github.com/DBF228), который нашёл, как включить пространственное стерео, и поделился со мной способом, и [Richy-Z](https://gist.github.com/Richy-Z/b4b093010c26f198d034329528e0088a) за описание скрытой настройки.

@@ -39,4 +39,4 @@ Testé sur un Hackintosh avec macOS 26.7.1 et des AirPods Pro (1re génération)
 
 ## Merci
 
-Merci à [DBF228](https://github.com/DBF228) pour la stéréo spatialisée, et à [Richy-Z](https://gist.github.com/Richy-Z/b4b093010c26f198d034329528e0088a) qui a trouvé le réglage caché.
+Merci à [DBF228](https://github.com/DBF228), qui a trouvé comment activer la stéréo spatialisée et m'a partagé la méthode, et à [Richy-Z](https://gist.github.com/Richy-Z/b4b093010c26f198d034329528e0088a), qui a documenté le réglage caché.

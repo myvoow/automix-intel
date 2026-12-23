@@ -4,7 +4,7 @@
 #   bash spatial-stereo-intel.sh            turns it on
 #   bash spatial-stereo-intel.sh uninstall  turns it off
 #
-# Sets one hidden macOS setting, found by Richy-Z:
+# Sets one hidden macOS setting, documented by Richy-Z:
 # https://gist.github.com/Richy-Z/b4b093010c26f198d034329528e0088a
 # Asks for your password. Restart your Mac afterwards.
 set -euo pipefail
