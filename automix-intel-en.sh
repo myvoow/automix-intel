@@ -6,7 +6,7 @@
 #   bash automix-intel-en.sh uninstall    removes everything (quits Music)
 #
 # You need: an Intel Mac, macOS 26 or later, Apple's tools (Xcode Command Line Tools) and AMFI
-# relaxed (boot-arg amfi_get_out_of_my_way=1, as on most OpenCore Hackintoshes).
+# disabled (boot-arg amfi_get_out_of_my_way=1, as on most OpenCore Hackintoshes).
 # Nothing is changed on the system volume. Music is only modified when opened with the launcher.
 
 
@@ -48,9 +48,9 @@ fi
 [[ "$(sw_vers -productVersion | cut -d. -f1)" -ge 26 ]] || die "AutoMix requires macOS 26 or later."
 # Apple's tools must be present to compile.
 xcode-select -p >/dev/null 2>&1 || die "Install Apple's tools first: xcode-select --install"
-# AMFI relaxed? If not, just a warning: macOS will probably reject the patch.
+# AMFI disabled? If not, just a warning: macOS will probably reject the patch.
 if ! sysctl -n kern.bootargs 2>/dev/null | grep -Eq 'amfi_get_out_of_my_way=(1|0x1)|amfi=0x80'; then
-  warn "AMFI does not look relaxed (no amfi_get_out_of_my_way=1 boot-arg)."
+  warn "AMFI does not look disabled (no amfi_get_out_of_my_way=1 boot-arg)."
   warn "macOS will probably refuse to load the patch into Music. Continuing anyway."
 fi
 

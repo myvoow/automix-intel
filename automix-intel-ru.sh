@@ -5,7 +5,7 @@
 #   bash automix-intel-ru.sh --no-launch  только устанавливает, не трогая открытую Музыку
 #   bash automix-intel-ru.sh uninstall    удаляет всё (закрывает Музыку)
 #
-# Нужны: Mac с Intel, macOS 26 или новее, инструменты Apple (Xcode Command Line Tools) и ослабленный
+# Нужны: Mac с Intel, macOS 26 или новее, инструменты Apple (Xcode Command Line Tools) и отключённый
 # AMFI (boot-arg amfi_get_out_of_my_way=1, как на большинстве хакинтошей с OpenCore).
 # Системный том не изменяется. Музыка изменяется, только если открыть её через лаунчер.
 
@@ -48,9 +48,9 @@ fi
 [[ "$(sw_vers -productVersion | cut -d. -f1)" -ge 26 ]] || die "Для AutoMix нужна macOS 26 или новее."
 # Для компиляции нужны инструменты Apple.
 xcode-select -p >/dev/null 2>&1 || die "Сначала установи инструменты Apple: xcode-select --install"
-# AMFI ослаблен? Если нет, только предупреждение: macOS, скорее всего, отклонит патч.
+# AMFI отключён? Если нет, только предупреждение: macOS, скорее всего, отклонит патч.
 if ! sysctl -n kern.bootargs 2>/dev/null | grep -Eq 'amfi_get_out_of_my_way=(1|0x1)|amfi=0x80'; then
-  warn "Похоже, AMFI не ослаблен (нет boot-arg amfi_get_out_of_my_way=1)."
+  warn "Похоже, AMFI не отключён (нет boot-arg amfi_get_out_of_my_way=1)."
   warn "macOS, скорее всего, не даст загрузить патч в Музыку. Всё равно продолжаю."
 fi
 

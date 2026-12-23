@@ -10,7 +10,7 @@ Apple a désactivé AutoMix dans la version Intel de Musique : le script compile
 
 - Mac Intel, macOS 26 ou plus
 - Xcode Command Line Tools (`xcode-select --install`)
-- AMFI relâché (`amfi_get_out_of_my_way=1`). **Ça baisse la sécurité de macOS.**
+- AMFI désactivé (`amfi_get_out_of_my_way=1`). **Ça baisse la sécurité de macOS.**
 
 ## Utilisation
 

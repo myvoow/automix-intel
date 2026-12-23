@@ -6,7 +6,7 @@
 #   bash automix-intel-cn.sh uninstall    全部移除（会退出“音乐”）
 #
 # 需要：Intel Mac、macOS 26 或更高版本、Apple 命令行工具（Xcode Command Line Tools），并且 AMFI
-# 已放宽（boot-arg amfi_get_out_of_my_way=1，大多数 OpenCore 黑苹果都是如此）。
+# 已关闭（boot-arg amfi_get_out_of_my_way=1，大多数 OpenCore 黑苹果都是如此）。
 # 不会修改系统卷。只有通过启动器打开时，“音乐”才会被修改。
 
 
@@ -48,9 +48,9 @@ fi
 [[ "$(sw_vers -productVersion | cut -d. -f1)" -ge 26 ]] || die "AutoMix 需要 macOS 26 或更高版本。"
 # 需要 Apple 命令行工具才能编译。
 xcode-select -p >/dev/null 2>&1 || die "请先安装 Apple 命令行工具：xcode-select --install"
-# AMFI 是否已放宽？如果没有，仅给出警告：macOS 很可能会拒绝补丁。
+# AMFI 是否已关闭？如果没有，仅给出警告：macOS 很可能会拒绝补丁。
 if ! sysctl -n kern.bootargs 2>/dev/null | grep -Eq 'amfi_get_out_of_my_way=(1|0x1)|amfi=0x80'; then
-  warn "AMFI 似乎没有放宽（缺少 boot-arg amfi_get_out_of_my_way=1）。"
+  warn "AMFI 似乎没有关闭（缺少 boot-arg amfi_get_out_of_my_way=1）。"
   warn "macOS 很可能会拒绝将补丁加载到“音乐”中。仍将继续。"
 fi
 
