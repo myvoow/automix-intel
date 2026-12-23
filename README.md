@@ -21,3 +21,5 @@ bash automix-intel-fr.sh uninstall    # enlève tout
 ```
 
 Ensuite, ouvre toujours Musique avec « Music (AutoMix) ».
+
+Dans Musique > Réglages > Lecture, règle la diffusion sur « Lossless (24 bits/48 kHz) » au maximum : AutoMix ne marche pas avec « Lossless haute qualité (24 bits/192 kHz) ».

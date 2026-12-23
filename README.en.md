@@ -21,3 +21,5 @@ bash automix-intel-en.sh uninstall    # removes everything
 ```
 
 From now on, always open Music with "Music (AutoMix)".
+
+In Music > Settings > Playback, set streaming to "Lossless (24-bit/48 kHz)" at most: AutoMix does not work with "Hi-Res Lossless (24-bit/192 kHz)".

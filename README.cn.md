@@ -21,3 +21,5 @@ bash automix-intel-cn.sh uninstall    # 全部移除
 ```
 
 之后请始终通过“Music (AutoMix)”打开“音乐”。
+
+在“音乐”>“设置”>“播放”中，流媒体音质最高选择“无损（24 位/48 kHz）”：AutoMix 不支持“高解析度无损（24 位/192 kHz）”。
