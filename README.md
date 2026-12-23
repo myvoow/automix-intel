@@ -1,6 +1,6 @@
 # automix-intel
 
-Active AutoMix d'Apple Music sur les Mac Intel.
+Active AutoMix d'Apple Music sur les Mac Intel. Marche aussi sur les Hackintosh.
 
 ## Il faut
 
