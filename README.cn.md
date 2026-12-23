@@ -1,0 +1,21 @@
+[Français](README.md) | [English](README.en.md) | [简体中文](README.cn.md) | [Русский](README.ru.md)
+
+# automix-intel
+
+在 Intel Mac 上启用 Apple Music 的 AutoMix。也适用于黑苹果。
+
+## 要求
+
+- Intel Mac，macOS 26 或更高版本
+- Xcode Command Line Tools (`xcode-select --install`)
+- 放宽 AMFI（`amfi_get_out_of_my_way=1`）。**这会降低 macOS 的安全性。**
+
+## 使用方法
+
+```bash
+bash automix-intel-cn.sh              # 安装并打开“音乐”
+bash automix-intel-cn.sh --no-launch  # 仅安装
+bash automix-intel-cn.sh uninstall    # 全部移除
+```
+
+之后请始终通过“Music (AutoMix)”打开“音乐”。
