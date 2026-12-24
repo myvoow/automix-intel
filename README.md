@@ -4,6 +4,8 @@
 
 > Si tu es ici, tu seras probablement intéressé par [spatial-stereo-intel](https://github.com/myvoow/spatial-stereo-intel), pour activer la stéréo spatialisée avec des AirPods sur Mac Intel.
 
+**Ça fonctionne même sur le grille-pain qui me sert de MacBook Pro avec un i5-7267U.**
+
 Active AutoMix d'Apple Music sur les Mac Intel. Marche aussi sur les Hackintosh.
 
 Apple a désactivé AutoMix dans la version Intel de Musique : le script compile un petit correctif qui le réactive à l'ouverture de l'app, sans toucher au système.
