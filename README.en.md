@@ -24,6 +24,8 @@ From now on, always open Music with "Music (AutoMix)".
 
 In Music > Settings > Playback, set streaming to "Lossless (24-bit/48 kHz)" at most: AutoMix does not work with "Hi-Res Lossless (24-bit/192 kHz)".
 
+AutoMix tested on a Hackintosh with macOS 26.7.1.
+
 ## Spatialize Stereo with AirPods
 
 A separate script turns on Spatialize Stereo on Intel Macs, using a hidden macOS setting. You don't need to disable AMFI, and it works without AutoMix.
@@ -35,7 +37,7 @@ bash spatial-stereo-intel.sh uninstall  # turns it off
 
 Restart your Mac, play a song with your AirPods, then open Control Center > Sound.
 
-Tested on a Hackintosh with macOS 26.7.1 and AirPods Pro (1st generation). A macOS update may break it.
+Tested on a Hackintosh (macOS 26.7.1, 1st generation AirPods Pro) and on a 13-inch 2017 MacBook Pro (macOS Sequoia). A macOS update may break it.
 
 ## Thanks
 

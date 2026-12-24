@@ -24,6 +24,8 @@ bash automix-intel-cn.sh uninstall    # 全部移除
 
 在“音乐”>“设置”>“播放”中，流媒体音质最高选择“无损（24 位/48 kHz）”：AutoMix 不支持“高解析度无损（24 位/192 kHz）”。
 
+AutoMix 已在黑苹果上测试（macOS 26.7.1）。
+
 ## AirPods 立体声空间化（Spatialize Stereo）
 
 另有一个独立脚本，通过 macOS 的隐藏设置在 Intel Mac 上启用立体声空间化。不需要关闭 AMFI，也不依赖 AutoMix。
@@ -35,7 +37,7 @@ bash spatial-stereo-intel.sh uninstall  # 停用
 
 重新启动 Mac，用 AirPods 播放一首歌，然后打开“控制中心”>“声音”。
 
-已在黑苹果上测试：macOS 26.7.1，AirPods Pro（第一代）。macOS 更新后可能会失效。
+已在黑苹果（macOS 26.7.1，AirPods Pro 第一代）和 2017 年 13 英寸 MacBook Pro（macOS Sequoia）上测试。macOS 更新后可能会失效。
 
 ## 致谢
 

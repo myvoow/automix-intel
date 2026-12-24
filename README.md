@@ -24,6 +24,8 @@ Ensuite, ouvre toujours Musique avec « Music (AutoMix) ».
 
 Dans Musique > Réglages > Lecture, règle la diffusion sur « Lossless (24 bits/48 kHz) » au maximum : AutoMix ne marche pas avec « Lossless haute qualité (24 bits/192 kHz) ».
 
+AutoMix testé sur un Hackintosh avec macOS 26.7.1.
+
 ## Stéréo spatialisée avec des AirPods
 
 Un script à part active la stéréo spatialisée sur Mac Intel, avec un réglage caché de macOS. Pas besoin de désactiver AMFI, et ça marche sans AutoMix.
@@ -35,7 +37,7 @@ bash spatial-stereo-intel.sh uninstall  # désactive
 
 Redémarre le Mac, lance un morceau avec tes AirPods, puis ouvre Centre de contrôle > Son.
 
-Testé sur un Hackintosh avec macOS 26.7.1 et des AirPods Pro (1re génération). Une mise à jour de macOS peut casser l'astuce.
+Testé sur un Hackintosh (macOS 26.7.1, AirPods Pro 1re génération) et sur un MacBook Pro 13 pouces 2017 (macOS Sequoia). Une mise à jour de macOS peut casser l'astuce.
 
 ## Merci
 
