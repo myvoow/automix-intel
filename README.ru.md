@@ -2,6 +2,8 @@
 
 # automix-intel
 
+> Раз ты здесь, тебе, скорее всего, будет интересен и [spatial-stereo-intel](https://github.com/myvoow/spatial-stereo-intel): он включает пространственное стерео с AirPods на Mac с Intel.
+
 Включает AutoMix из Apple Music на Mac с Intel. Работает и на хакинтошах.
 
 Apple отключила AutoMix в версии Музыки для Intel. Скрипт собирает небольшой патч, который включает его при открытии приложения, не трогая систему.
@@ -25,20 +27,3 @@ bash automix-intel-ru.sh uninstall    # удаляет всё
 В меню «Музыка» > «Настройки» > «Воспроизведение» выбери для стриминга качество не выше Lossless (24 бит/48 кГц): с Hi-Res Lossless (24 бит/192 кГц) AutoMix не работает.
 
 AutoMix проверен на хакинтоше с macOS 26.7.1.
-
-## Пространственное стерео с AirPods (Spatialize Stereo)
-
-Отдельный скрипт включает пространственное стерео на Mac с Intel через скрытую настройку macOS. Отключать AMFI не нужно, AutoMix тоже не требуется.
-
-```bash
-bash spatial-stereo-intel.sh            # включает
-bash spatial-stereo-intel.sh uninstall  # выключает
-```
-
-Перезагрузи Mac, включи песню в AirPods и открой «Пункт управления» > «Звук».
-
-Проверено на хакинтоше (macOS 26.7.1, AirPods Pro 1-го поколения) и на 13-дюймовом MacBook Pro 2017 года (macOS Sequoia). Обновление macOS может всё сломать.
-
-## Благодарности
-
-Спасибо [DBF228](https://github.com/DBF228), который нашёл, как включить пространственное стерео, и поделился со мной способом, и [Richy-Z](https://gist.github.com/Richy-Z/b4b093010c26f198d034329528e0088a) за описание скрытой настройки.
